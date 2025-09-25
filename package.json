@@ -1,0 +1,22 @@
+{
+  "name": "ai-sdk-toolkit",
+  "version": "0.0.1",
+  "description": "AI SDK Toolkit.",
+  "bin": {
+    "toolkit": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "commands",
+    "index.js",
+    "README.md"
+  ],
+  "keywords": ["ai", "toolkit", "cli", "sdk", "vercel", "shadcn"],
+  "author": "Facundo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facundotech/ai-sdk-toolkit.git"
+  },
+  "homepage": "https://ai-sdk-toolkit.dev",
+  "license": "MIT"
+}
